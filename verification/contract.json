@@ -1,0 +1,8 @@
+{
+  "scope": "离线依赖源码归档器，校验声明依赖集合与已缓存集合完整覆盖性以及归档总大小上限，缺包或超限拒绝打包。",
+  "domain": "声明依赖掩码、缓存掩码与字节配额共 32 组归档验证。",
+  "mutant": [
+    "    if (cached_mask & required_mask) != required_mask {",
+    "    if (cached_mask & required_mask) == 0 && required_mask != 0 {"
+  ]
+}
