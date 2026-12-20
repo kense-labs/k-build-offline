@@ -1,6 +1,6 @@
 # k-build-offline
 
-K0888 · 离线依赖归档 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0888 · 离线依赖归档 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 离线依赖源码归档器，校验声明依赖集合与已缓存集合完整覆盖性以及归档总大小上限，缺包或超限拒绝打包。
 
@@ -11,7 +11,7 @@ K0888 · 离线依赖归档 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import build_offline;`：
 
 ```sh
-k add kense-labs/k-build-offline --version "^0.1.0"
+k add kense-labs/k-build-offline --version "^0.1.1"
 k lock
 k audit
 ```
