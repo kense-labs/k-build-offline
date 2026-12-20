@@ -1,7 +1,7 @@
 namespace build_offline;
 
 import std;
-import .internal.core;
+import .internal.build_offline_core;
 
 struct BundleResult {
     ok:             bool = false,
@@ -25,7 +25,7 @@ fn pack_sources(required_mask: i64, cached_mask: i64, bytes_per_pkg: i64, max_by
     if (cached_mask & required_mask) != required_mask {
         return BundleResult { ok: false, rc: 2, .. };
     }
-    let cnt = core::count_bits8(required_mask);
+    let cnt = build_offline_core::count_bits8(required_mask);
     let total = cnt * bytes_per_pkg;
     if total > max_bytes {
         return BundleResult { ok: false, rc: 3, packaged_count: cnt, total_bytes: total };

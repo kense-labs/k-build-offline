@@ -1,4 +1,4 @@
-namespace core;
+namespace build_offline_core;
 
 import std;
 
