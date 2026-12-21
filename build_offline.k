@@ -10,7 +10,7 @@ struct BundleResult {
     total_bytes:    i64  = 0,
 }
 
-fn offline_diagnostic(rc: i64) -> const u8[:] {
+inline fn offline_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_bundle_parameters"; }
     if rc == 2 { return "missing_cached_dependency"; }
@@ -18,7 +18,7 @@ fn offline_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn pack_sources(required_mask: i64, cached_mask: i64, bytes_per_pkg: i64, max_bytes: i64) -> BundleResult {
+inline fn pack_sources(required_mask: i64, cached_mask: i64, bytes_per_pkg: i64, max_bytes: i64) -> BundleResult {
     if required_mask < 0 || cached_mask < 0 || bytes_per_pkg <= 0 || max_bytes <= 0 {
         return BundleResult { ok: false, rc: 1, .. };
     }
